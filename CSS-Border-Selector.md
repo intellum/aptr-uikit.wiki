@@ -4,7 +4,6 @@
 
 ### Example
 ```javascript
-var value = "something";
 <CSSSelector
     top={}
     right={}
