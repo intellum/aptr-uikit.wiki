@@ -2,6 +2,8 @@
 
 [ButtonGroup](https://github.com/appitierre/aptr-uikit/wiki/Button-Group)
 
+[CollectionItem](https://github.com/appitierre/aptr-uikit/wiki/Collection-Item)
+
 [FlatButton](https://github.com/appitierre/aptr-uikit/wiki/Flat-Button)
 
 [CSS Border Selector](https://github.com/appitierre/aptr-uikit/wiki/CSS-Border-Selector)
