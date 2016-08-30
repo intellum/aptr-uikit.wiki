@@ -28,4 +28,5 @@ onClick: function() {
 
 ### Related
 * [FlatButton](www.)
+* [ButtonGroup](www.)
 
