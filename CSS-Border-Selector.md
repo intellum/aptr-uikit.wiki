@@ -6,6 +6,10 @@
 ```javascript
 var value = "something";
 <CSSSelector
-    value={value}
+    top={}
+    right={}
+    bottom={}
+    left={}
+    onChange={}
 />
 ```
