@@ -1,1 +1,1 @@
-[CSS Selector](https://github.com/appitierre/aptr-uikit/wiki/CSS-Border-Selector)
+[CSS Border Selector](https://github.com/appitierre/aptr-uikit/wiki/CSS-Border-Selector)
