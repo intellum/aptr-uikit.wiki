@@ -8,8 +8,8 @@ The props needed for this component are listed and explained below:
 * ``className`` - This prop must be a ``string``.
 * ``buttonType`` - This prop must be a ``string``.
 * ``value`` - This prop must be a ``string``.
-* ``buttons`` - This prop must be a ``object``.
-* ``onChange`` - This prop must be a ``function``
+* ``buttons`` - This prop must be a ``object``. In the object you must have two keys that come with a value. These are a _icon and _value. 
+* ``onChange`` - This prop must be a ``function``.
 
 ### Example
 ```javascript
@@ -30,3 +30,5 @@ onChange: function() {
 }
 ```
 ### Related
+* [Button](www.)
+* [DropDown](www.)
