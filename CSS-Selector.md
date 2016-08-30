@@ -7,3 +7,6 @@ var value = "something";
     value={value}
 />
 ```
+
+### Props
+
