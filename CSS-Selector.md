@@ -1,5 +1,7 @@
 # CSS Selector
 
+### Props
+
 ### Example
 ```javascript
 var value = "something";
@@ -7,6 +9,3 @@ var value = "something";
     value={value}
 />
 ```
-
-### Props
-
