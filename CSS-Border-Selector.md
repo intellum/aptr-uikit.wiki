@@ -1,18 +1,18 @@
 # CssBorderSelector
-The Css Border Selector component consists of 5 button elements. As the title of the component suggests this would be best used as a selector for borders. You have the ability to select all the borders by clicking the middle button, or alternatively you could be creative and individually select what sides you want to be borderd.
+The Css Border Selector component consists of 5 button elements. As the title of the component suggests this would be best used as a selector for borders. You have the ability to select all the borders by clicking the middle button, or alternatively you could be creative and individually select what sides you want to be bordered.
 
 ![](https://github.com/appitierre/aptr-uikit/blob/master/src/images/CssBorderSelector.png)
   
 ### Props
 The props needed for this component are listed and explained below:
 
-* ``top`` - This prop must be a ``boolean``. The true or false would tell the top selector of the component whether it is selected or not.
+* ``top`` - This prop must be a ``boolean``. The true or false will tell the top selector of the component whether it is selected or not.
 
-* ``bottom`` - This prop must be a ``boolean``. The true or false would tell the bottom selector of the component whether it is selected or not.
+* ``bottom`` - This prop must be a ``boolean``. The true or false will tell the bottom selector of the component whether it is selected or not.
 
-* ``right`` - This prop must be a ``boolean``. The true or false would tell the right selector of the component whether it is selected or not.
+* ``right`` - This prop must be a ``boolean``. The true or false will tell the right selector of the component whether it is selected or not.
 
-* ``left`` - This prop must be a ``boolean``. The true or false would tell the left selector of the component whether it is selected or not.
+* ``left`` - This prop must be a ``boolean``. The true or false will tell the left selector of the component whether it is selected or not.
 
 * ``onChange`` - This prop must be a ``function``. The onChange function gets triggered every time a selectors state changes. Inside the component, the function passes back the ``boolean`` value of each selector.
      
@@ -46,3 +46,5 @@ onChange: function(top, right, bottom, left) {
 ```
 
 ### Related
+* [Button](www.google.com)
+* [ButtonGroup](www.google.com)
