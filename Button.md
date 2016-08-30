@@ -1,4 +1,31 @@
 # Button
 A Button indicates a possible interaction. A standard Button element in Evolve usally consists of an onClick event along with some text and an icon. 
 
-![](https://github.com/appitierre/aptr-uikit/blob/master/src/images/Button.png) 
+![](https://github.com/appitierre/aptr-uikit/blob/master/src/images/Button.png)
+
+### Props
+The props needed for this component are listed and explained below:
+
+* ``icon`` - This prop must be a ``string`` and will add the classname of icon-[icon], e.g. "icon-star"
+* ``iconPostion`` - This prop must be a ``string``. Without this prop on your component, the icon at default is postioned on the left side. You may only position the icon to the left or to the right.
+* ``text`` - This prop must be a ``string``. This is the main text that will displayed on the button.
+* ``className`` - This prop must be a ``string``. You have the ability to give your button a specific className. 
+* ``onClick`` - This prop must be a ``function``.
+
+### Example
+```javascript
+<Button 
+    icon="trash" 
+    text="Primary Button"
+    className="primary"
+    onClick={this.onClick}/>
+
+// ...React Component
+onClick: function() {
+    console.log('this button has been clicked');
+}
+```
+
+### Related
+* [FlatButton](www.)
+
