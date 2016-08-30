@@ -1,4 +1,4 @@
-![](file:///Users/BrandonKarunakaran/Downloads/gamification.jpg) # CSSBorderSelector
+# CssBorderSelector
 The Css Border Selector component consists of 5 button elements. As the title of the component suggests this would be best used as a selector for borders. You have the ability to select all the borders by clicking the middle button, or alternatively you could be creative and individually select what sides you want to be borderd.  
 ### Props
 The props needed for this component are listed and explained below:
