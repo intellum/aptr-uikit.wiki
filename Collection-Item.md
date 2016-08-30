@@ -20,3 +20,5 @@ A collection item Similarly too a list item takes in a range of different elemen
 />
 ```
 ### Related
+* [Button](www.google.com)
+* [Tag](www.google.com)
