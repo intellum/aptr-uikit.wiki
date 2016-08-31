@@ -4,6 +4,17 @@ Similar to the Css Border Selector, the Css Border Radius Selector consists of 5
 ![](https://github.com/appitierre/aptr-uikit/blob/master/src/images/CssBorderRadiusSelector.png)
 
 ### Props
+The props needed for this component are listed and explained below:
+
+* ``topLeft`` - This prop must be a ``boolean``.
+
+* ``topRight`` - This prop must be a ``boolean``.
+
+* ``bottomLeft`` - This prop must be a ``boolean``.
+
+* ``bottomRight`` - This prop must be a ``boolean``.
+
+* ``onChange`` - This prop must be a ``function``.
 
 ### Example
 
