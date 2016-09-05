@@ -16,5 +16,8 @@ Compiles your files and starts a local server.
 ### Components
 Take a look at the list of components below and how you can use them yourself. 
 * Button
+* ButtonGroup
+* ColletionItem
 * FlatButton
+* 
 
