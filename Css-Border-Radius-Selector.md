@@ -25,7 +25,28 @@ The props needed for this component are listed and explained below:
     bottomLeft={this.state.bottomLeft}
     onChange={this.onRadiusSelectorChanged}
 />
+//...React component
+getInitialState: function() {
+    return {
+        topLeft: true,
+        topRight: false,
+        bottomRight: false,
+        bottomLeft: true        
+    }
+},
+
+onChange: function(topLeft, topRight, bottomRight, bottomLeft) {
+    this.setState({
+        topLeft: topLeft,
+        topRight: topRight,
+        bottomRight: bottomRight,
+        bottomLeft: bottomLeft              
+    })
+}
 
 ```
 
 ### Related
+* [Button](https://github.com/appitierre/aptr-uikit/wiki/Button)
+* [ButtonGroup](https://github.com/appitierre/aptr-uikit/wiki/Button-Group)
+* [CssBorderSelector](https://github.com/appitierre/aptr-uikit/wiki/CSS-Border-Selector)
