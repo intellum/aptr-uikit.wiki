@@ -20,5 +20,6 @@ Take a look at the list of components below and how you can use them yourself.
 * [ColletionItem](https://github.com/appitierre/aptr-uikit/wiki/Collection-Item)
 * [CSSBorderRadiusSelector](https://github.com/appitierre/aptr-uikit/wiki/CSS-Border-Radius-Selector)
 * [CssBorderSelector](https://github.com/appitierre/aptr-uikit/wiki/CSS-Border-Selector)
+* [CssValue](https://github.com/appitierre/aptr-uikit/wiki/CSS-Value)
 * [FlatButton](https://github.com/appitierre/aptr-uikit/wiki/Flat-Button)
 
