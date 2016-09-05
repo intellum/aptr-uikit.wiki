@@ -13,3 +13,6 @@ Compiles your files and starts a local server.
 
 `$ npm start`
 
+### Components
+On the right side, have a look at all of our components and how you can use them yourself.
+
