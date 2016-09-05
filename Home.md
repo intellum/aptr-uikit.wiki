@@ -7,3 +7,6 @@ Appitierre's UI kit, built using React, consists of a range of different compone
 Assuming you have Node JS installed run the following commands to save UI kit to your system.
 
 `$ npm install aptr-uikit --save`
+
+### For Developers
+
