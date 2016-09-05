@@ -9,4 +9,7 @@ Assuming you have Node JS installed run the following commands to save UI kit to
 `$ npm install aptr-uikit --save`
 
 ### For Developers
+Compiles your files and starts a local server.
+
+`$ npm start`
 
