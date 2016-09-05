@@ -17,5 +17,15 @@ The props needed for this component are listed and explained below:
 * ``onChange`` - This prop must be a ``function``.
 
 ### Example
+```javascript
+<CssBorderRadiusSelector 
+    topLeft={this.state.topLeft}
+    topRight={this.state.topRight}
+    bottomRight={this.state.bottomRight}
+    bottomLeft={this.state.bottomLeft}
+    onChange={this.onRadiusSelectorChanged}
+/>
+
+```
 
 ### Related
