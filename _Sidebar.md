@@ -1,4 +1,4 @@
-# Components
+# Contents
 
 [Home](https://github.com/appitierre/aptr-uikit/wiki/Home)
 
