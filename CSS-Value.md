@@ -35,6 +35,22 @@ onWidthChanged: function(value) {
         width: value
     })
 }
+
+onWidthIncrease: function(increaseBy) {
+    this.setState({
+        width: this.state.width + (1 * increaseBy)
+    })
+},
+
+onWidthDecrease: function(decreaseBy) {
+    this.setState({
+        width: this.state.width - (1 * decreaseBy)
+    })
+},
+
 ```
 
 ### Related
+* [Button](https://github.com/appitierre/aptr-uikit/wiki/Button)
+* [CssBorderSelector](https://github.com/appitierre/aptr-uikit/wiki/CSS-Border-Selector)
+* [CssBorderRadiusSelector](https://github.com/appitierre/aptr-uikit/wiki/CSS-Border-Radius-Selector)
