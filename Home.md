@@ -25,6 +25,7 @@ Take a look at the list of components below and how you can use them yourself.
 * [FlatButton](https://github.com/appitierre/aptr-uikit/wiki/Flat-Button)
 * [Message](https://github.com/appitierre/aptr-uikit/wiki/Message)
 * [Pagination](https://github.com/appitierre/aptr-uikit/wiki/Pagination)
+* [Search Bar](https://github.com/appitierre/aptr-uikit/wiki/Search-Bar)
 
 
 
