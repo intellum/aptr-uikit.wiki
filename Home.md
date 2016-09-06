@@ -14,7 +14,8 @@ Compiles your files and starts a local server.
 `$ npm start`
 
 ### Components
-Take a look at the list of components below and how you can use them yourself. 
+Take a look at the list of components below and how you can use them yourself.
+* [ActionBar](https://github.com/appitierre/aptr-uikit/wiki/Action-Bar) 
 * [Button](https://github.com/appitierre/aptr-uikit/wiki/Button)
 * [ButtonGroup](https://github.com/appitierre/aptr-uikit/wiki/Button-Group)
 * [ColletionItem](https://github.com/appitierre/aptr-uikit/wiki/Collection-Item)
