@@ -22,4 +22,6 @@ Take a look at the list of components below and how you can use them yourself.
 * [CssBorderSelector](https://github.com/appitierre/aptr-uikit/wiki/CSS-Border-Selector)
 * [CssValue](https://github.com/appitierre/aptr-uikit/wiki/CSS-Value)
 * [FlatButton](https://github.com/appitierre/aptr-uikit/wiki/Flat-Button)
+* [Message](https://github.com/appitierre/aptr-uikit/wiki/Message)
+
 
