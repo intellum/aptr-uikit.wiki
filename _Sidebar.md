@@ -2,6 +2,8 @@
 
 [Home](https://github.com/appitierre/aptr-uikit/wiki/Home)
 
+[Action Bar](https://github.com/appitierre/aptr-uikit/wiki/Action-Bar)
+
 [Button](https://github.com/appitierre/aptr-uikit/wiki/Button)
 
 [Button Group](https://github.com/appitierre/aptr-uikit/wiki/Button-Group)
