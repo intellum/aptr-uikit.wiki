@@ -25,3 +25,5 @@
 [Pagination](https://github.com/appitierre/aptr-uikit/wiki/Pagination)
 
 [Search Bar](https://github.com/appitierre/aptr-uikit/wiki/Search-Bar)
+
+[StarRating](https://github.com/appitierre/aptr-uikit/wiki/Star-Rating)
