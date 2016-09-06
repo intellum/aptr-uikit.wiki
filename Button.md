@@ -7,9 +7,13 @@ A Button indicates a possible interaction. A standard Button element in Evolve u
 The props needed for this component are listed and explained below:
 
 * ``icon`` - This prop must be a ``string`` and will add the classname of icon-[icon], e.g. "icon-star"
+
 * ``iconPostion`` - This prop must be a ``string``. Without this prop on your component, the icon at default is postioned on the left side. You may only position the icon to the left or to the right.
+
 * ``text`` - This prop must be a ``string``. This is the main text that will displayed on the button.
+
 * ``className`` - This prop must be a ``string``. You have the ability to give your button a specific className. 
+
 * ``onClick`` - This prop must be a ``function``.
 
 ### Example
