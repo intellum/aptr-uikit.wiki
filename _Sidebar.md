@@ -8,6 +8,8 @@
 
 [Button Group](https://github.com/appitierre/aptr-uikit/wiki/Button-Group)
 
+[Card](https://github.com/appitierre/aptr-uikit/wiki/Card)
+
 [Collection Item](https://github.com/appitierre/aptr-uikit/wiki/Collection-Item)
 
 [CSS Border Radius Selector](https://github.com/appitierre/aptr-uikit/wiki/CSS-Border-Radius-Selector)
