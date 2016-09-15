@@ -20,6 +20,8 @@
 
 [Flat Button](https://github.com/appitierre/aptr-uikit/wiki/Flat-Button)
 
+[Folder](https://github.com/appitierre/aptr-uikit/wiki/Folder)
+
 [Message](https://github.com/appitierre/aptr-uikit/wiki/Message)
 
 [Pagination](https://github.com/appitierre/aptr-uikit/wiki/Pagination)
