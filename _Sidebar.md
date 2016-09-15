@@ -26,6 +26,8 @@
 
 [Pagination](https://github.com/appitierre/aptr-uikit/wiki/Pagination)
 
+[Progress Bar](https://github.com/appitierre/aptr-uikit/wiki/Progress-Bar)
+
 [Search Bar](https://github.com/appitierre/aptr-uikit/wiki/Search-Bar)
 
 [Select Option](https://github.com/appitierre/aptr-uikit/wiki/Select-Option)
