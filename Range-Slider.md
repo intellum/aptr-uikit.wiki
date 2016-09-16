@@ -27,4 +27,5 @@ The props needed for this component are listed and explained below:
 ```
 
 ### Related
+* [RangeSlider](https://github.com/appitierre/aptr-uikit/wiki/Progress-Bar)
 
