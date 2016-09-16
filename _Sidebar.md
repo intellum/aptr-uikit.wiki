@@ -28,6 +28,8 @@
 
 [Progress Bar](https://github.com/appitierre/aptr-uikit/wiki/Progress-Bar)
 
+[Range Slider](https://github.com/appitierre/aptr-uikit/wiki/Range-Slider)
+
 [Search Bar](https://github.com/appitierre/aptr-uikit/wiki/Search-Bar)
 
 [Select Option](https://github.com/appitierre/aptr-uikit/wiki/Select-Option)
