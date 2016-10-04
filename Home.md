@@ -25,6 +25,7 @@ Take a look at the list of components below and how you can use them yourself.
 * [CssValue](https://github.com/appitierre/aptr-uikit/wiki/CSS-Value)
 * [FlatButton](https://github.com/appitierre/aptr-uikit/wiki/Flat-Button)
 * [Folder](https://github.com/appitierre/aptr-uikit/wiki/Folder)
+* [List](https://github.com/appitierre/aptr-uikit/wiki/List)
 * [Message](https://github.com/appitierre/aptr-uikit/wiki/Message)
 * [Pagination](https://github.com/appitierre/aptr-uikit/wiki/Pagination)
 * [ProgressBar](https://github.com/appitierre/aptr-uikit/wiki/Progress-bar)
