@@ -21,9 +21,11 @@ The props needed for this component are listed and explained below:
 ### Example
 ```javascript
 <Button 
-    icon="trash" 
+    icon="trash"
+    iconPosition="left"
     text="Primary Button"
-    className="primary"
+    type="primary"
+    className="button-component"
     onClick={this.onClick}/>
 
 // ...React Component
