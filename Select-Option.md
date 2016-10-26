@@ -8,41 +8,47 @@ The props needed for this component are listed and explained below:
 
 * ``className`` - This prop must be a ``string``.
 
+* ``type`` - This prop must be a ``string``.
+
+* ``iconPosition`` - This prop must be a ``string``.
+
+* `isSmall` - This prop must be a ``boolean``. Use this to have a smaller version of the component
+
+* `initialText` - This prop must be a ``string``.
+
 * ``value`` - This prop must be a ``string``.
 
 * ``options`` - This prop must be a ``array of objects`` with the given keys shown in the example.
 
+* ``onChange`` - This prop must be a ``function``.
+
 ### Example
 ```javascript
-<SelectOption
-    className="options"
-    value="Ascending"
-    options={[
-        {
-            text: 'Ascending',
-            _value: 'Ascending',
-            index: 0,
-            onClick: this.onClick
-       },
-       {
-           text: 'Descending',
-           _value: 'Descending',
-           index: 1,
-           onClick: this.onClick
-       },
-       {
-          text: 'Recent',
-          _value: 'Recent',
-          index: 2,
-          onClick: this.onClick
-       },
-       {
-         text: 'Oldest',
-         _value: 'Oldest',
-         index: 3,
-         onClick: this.onClick
-       }
-    ]}
+<SelectOptions 
+	className="options"
+	type="primary"
+	isSmall={true}
+	value={this.state.value}
+	initialText="Select"
+	onChange={this.onSelectOptionChanged}
+	options={[
+		{
+		text: 'Ascending',
+		_value: 'ascending'
+		},
+		{
+		text: 'Descending',
+		_value: 'descending'
+		},
+		{
+		text: 'Recent',
+		_value: 'recent'
+		},
+		{
+		text: 'Oldest',
+		_value: 'oldest'
+		}
+	]}
 />
 ```
 ### Related
