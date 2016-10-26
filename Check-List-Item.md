@@ -6,7 +6,7 @@ The props needed for this component are listed and explained below:
 
 * ``isChecked`` - This prop must be a ``boolean``
 
-* ``onCheck`` - This prop must be a ``function`
+* ``onCheck`` - This prop must be a ``function``
 
 ### Example
 ```javascript
