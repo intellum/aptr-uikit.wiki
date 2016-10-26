@@ -16,6 +16,8 @@ The props needed for this component are listed and explained below:
 
 * ``onClick`` - This prop must be a ``function``.
 
+* ``type`` - This prop must be a ``string``.
+
 ### Example
 ```javascript
 <Button 
