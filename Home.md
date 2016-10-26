@@ -19,6 +19,7 @@ Take a look at the list of components below and how you can use them yourself.
 * [Button](https://github.com/appitierre/aptr-uikit/wiki/Button)
 * [ButtonGroup](https://github.com/appitierre/aptr-uikit/wiki/Button-Group)
 * [Card](https://github.com/appitierre/aptr-uikit/wiki/Card)
+* [CheckListItem](https://github.com/appitierre/aptr-uikit/wiki/Check-List-Item)
 * [CollectionItem](https://github.com/appitierre/aptr-uikit/wiki/Collection-Item)
 * [CSSBorderRadiusSelector](https://github.com/appitierre/aptr-uikit/wiki/CSS-Border-Radius-Selector)
 * [CssBorderSelector](https://github.com/appitierre/aptr-uikit/wiki/CSS-Border-Selector)
