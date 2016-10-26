@@ -10,6 +10,8 @@ The props needed for this component are listed and explained below:
 * ``value`` - This prop must be a ``string``.
 * ``buttons`` - This prop must be a ``object``. In the object you must have two keys that come with a value. These are a _icon and _value. 
 * ``onChange`` - This prop must be a ``function``.
+* `isSmall` - This prop must be a ``boolean``. Use this to have a smaller version of the component
+
 
 ### Example
 ```javascript
