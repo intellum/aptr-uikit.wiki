@@ -11,6 +11,7 @@ The props needed for this component are listed and explained below:
 * `onChange` - This prop must be a ``function``.
 * `onIncrease` - This prop must be a ``function``.
 * `onDecrease` - This prop must be a ``function``.
+* `isSmall` - This prop must be a ``boolean``. Use this to have a smaller version of the component
 
 ### Example
 ```javascript
