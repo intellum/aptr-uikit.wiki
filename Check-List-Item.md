@@ -32,7 +32,7 @@ onCheck: function() {
 ```
 
 ### Related
-
+* [List](https://github.com/appitierre/aptr-uikit/wiki/List)
 
 
  
