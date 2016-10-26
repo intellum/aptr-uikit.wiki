@@ -18,6 +18,8 @@ The props needed for this component are listed and explained below:
 
 * ``type`` - This prop must be a ``string``.
 
+* `isSmall` - This prop must be a ``boolean``. Use this to have a smaller version of the component
+
 ### Example
 ```javascript
 <Button 
