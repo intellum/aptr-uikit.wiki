@@ -10,6 +10,8 @@
 
 [Card](https://github.com/appitierre/aptr-uikit/wiki/Card)
 
+[Check List Item](https://github.com/appitierre/aptr-uikit/wiki/Check-List-Item)
+
 [Collection Item](https://github.com/appitierre/aptr-uikit/wiki/Collection-Item)
 
 [CSS Border Radius Selector](https://github.com/appitierre/aptr-uikit/wiki/CSS-Border-Radius-Selector)
