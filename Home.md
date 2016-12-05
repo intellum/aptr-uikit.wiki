@@ -15,7 +15,8 @@ Compiles your files and starts a local server.
 
 ### Components
 Take a look at the list of components below and how you can use them yourself.
-* [ActionBar](https://github.com/appitierre/aptr-uikit/wiki/Action-Bar) 
+* [ActionBar](https://github.com/appitierre/aptr-uikit/wiki/Action-Bar)
+* [AlertInfo](https://github.com/appitierre/aptr-uikit/wiki/Alert-Info)
 * [Button](https://github.com/appitierre/aptr-uikit/wiki/Button)
 * [ButtonGroup](https://github.com/appitierre/aptr-uikit/wiki/Button-Group)
 * [Card](https://github.com/appitierre/aptr-uikit/wiki/Card)
