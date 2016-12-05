@@ -1,7 +1,7 @@
 # CssValue
 The CSS Value component consists of 2 button elements, one that increases the value and one that decreases the value. This component also gives you the option to choose the unit you want to work in... just pass in the desired unit as a prop. An example of this component in good use would be if you had were building out an editor app, you could use the cssValue to increment and decrement things like height, width, border width etc etc.
 
-![](https://github.com/appitierre/aptr-uikit/blob/master/src/images/CssValue.png)
+![](https://github.com/appitierre/aptr-uikit/blob/master/src/images/CssValueExampleScreenshot.png)
 
 ### Props
 The props needed for this component are listed and explained below:
