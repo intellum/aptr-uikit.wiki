@@ -20,5 +20,6 @@ A collection item Similarly too a list item takes in a range of different elemen
 />
 ```
 ### Related
-* [Button](www.google.com)
-* [Tag](www.google.com)
+* [Button](https://github.com/appitierre/aptr-uikit/wiki/Button)
+* [CheckListItem](https://github.com/appitierre/aptr-uikit/wiki/Check-List-Item)
+* [List](https://github.com/appitierre/aptr-uikit/wiki/List)
