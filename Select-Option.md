@@ -1,7 +1,7 @@
 # SelectOption
 The select option component allows the user to select a value from a series of options.
 
-![](https://github.com/appitierre/aptr-uikit/blob/master/src/images/SelectOption.png)
+![](https://github.com/appitierre/aptr-uikit/blob/master/src/images/SelectOptionExampleScreenshot.png)
 
 ### Props
 The props needed for this component are listed and explained below:
