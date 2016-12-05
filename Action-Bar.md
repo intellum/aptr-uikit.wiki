@@ -24,3 +24,4 @@ There are no props needed for this component, you pass in what you want to rende
 ```
 ### Related
 * [Button](https://github.com/appitierre/aptr-uikit/wiki/Button)
+* [Pagination](https://github.com/appitierre/aptr-uikit/wiki/Pagination)
