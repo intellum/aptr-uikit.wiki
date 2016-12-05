@@ -1,7 +1,7 @@
 # Pagination
 The pagination component is used to navigate through pages quickly and easily.
 
-![](https://github.com/appitierre/aptr-uikit/blob/master/src/images/Pagination.png)
+![](https://github.com/appitierre/aptr-uikit/blob/master/src/images/PaginationExampleScreenshot.png)
 
 ### Props
 The props needed for this component are listed and explained below:
@@ -17,12 +17,18 @@ The props needed for this component are listed and explained below:
 ### Example
 ```javascript
 <Pagination 
-    currentPage={1}
-    totalPages={0}
+    currentPage={2}
+    totalPages={5}
     buttonType="secondary"
     className="course"
+/>,
+<Pagination 
+    currentPage={3}
+    totalPages={9}
+    buttonType="secondary"
+    className="course"
+    isSmall={true}
 />
-
 ```
 
 ### Related
