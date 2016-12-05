@@ -37,6 +37,6 @@ onClick: function() {
 ```
 
 ### Related
-* [FlatButton](www.)
-* [ButtonGroup](www.)
+* [FlatButton](https://github.com/appitierre/aptr-uikit/wiki/Flat-Button)
+* [ButtonGroup](https://github.com/appitierre/aptr-uikit/wiki/Button-Group)
 
