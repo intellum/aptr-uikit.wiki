@@ -9,7 +9,7 @@ The props needed for this component are listed and explained below:
 * ``buttonType`` - This prop must be a ``string``.
 * ``value`` - This prop must be a ``string``.
 * ``buttons`` - This prop must be a ``object``. In the object you must have two keys that come with a value. These are a _icon and _value. 
-* ``onChange`` - This prop must be a ``function``. 
+* ``onChange`` - This prop must be a ``function``. This will also get passed back a value.
 * `isSmall` - This prop must be a ``boolean``. Use this to have a smaller version of the component
 
 
@@ -27,10 +27,9 @@ The props needed for this component are listed and explained below:
         ]} 
 />
 // ...React Component
-onChange: function() {
-    console.log("this component has been changed")
+onChange: function(value) {
+    console.log("this component has been changed", value)
 }
 ```
 ### Related
-* [Button](www.)
-* [DropDown](www.)
+* [Button](https://github.com/appitierre/aptr-uikit/wiki/Button)
