@@ -46,5 +46,6 @@ onChange: function(top, right, bottom, left) {
 ```
 
 ### Related
-* [Button](www.google.com)
-* [ButtonGroup](www.google.com)
+* [Button](https://github.com/appitierre/aptr-uikit/wiki/Button)
+* [ButtonGroup](https://github.com/appitierre/aptr-uikit/wiki/Button-Group)
+* [CssBorderRadiusSelector](https://github.com/appitierre/aptr-uikit/wiki/CSS-Border-Radius-Selector)
