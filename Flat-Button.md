@@ -1,7 +1,8 @@
 # FlatButton
 A Flat button is displayed for frequently used actions. Generally a Button Action has no text, no background, only an icon.
 
-![](https://github.com/appitierre/aptr-uikit/blob/master/src/images/FlatButton.png)
+![](https://github.com/appitierre/aptr-uikit/blob/master/src/images/FlatButtonsExampleScreenshot.png)
+
 ### Props
 * ``className`` - This prop must be a ``string``.
 * ``type`` - This prop must be a ``string``.
@@ -23,6 +24,6 @@ onClick: function() {
 ```
 
 ### Related
-* [Button](www.)
-* [StarRating](www.)
-* [List](www.)
+* [Button](https://github.com/appitierre/aptr-uikit/wiki/Button)
+* [StarRating](https://github.com/appitierre/aptr-uikit/wiki/Star-Rating)
+* [List](https://github.com/appitierre/aptr-uikit/wiki/List)
