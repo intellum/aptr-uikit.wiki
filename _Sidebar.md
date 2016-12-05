@@ -4,7 +4,7 @@
 
 [Action Bar](https://github.com/appitierre/aptr-uikit/wiki/Action-Bar)
 
-[Alert Info](https://github.com/appitierre/aptr-uikit/wiki/alert-info)
+[Alert Info](https://github.com/appitierre/aptr-uikit/wiki/Alert-Info)
 
 [Button](https://github.com/appitierre/aptr-uikit/wiki/Button)
 
