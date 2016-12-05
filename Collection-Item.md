@@ -1,7 +1,7 @@
 # CollectionItem
 A collection item Similarly too a list item takes in a range of different elements. A Collection element usually consist of a content item and an action item underneath. 
 
-![](https://github.com/appitierre/aptr-uikit/blob/master/src/images/CollectionItem.png)
+![](https://github.com/appitierre/aptr-uikit/blob/master/src/images/CollectionItemExampleScreenshot.png)
 
 ### Props
 * ``className`` - This prop must be a ``string``.
