@@ -22,4 +22,4 @@ getInitialState: function() {
 ```   
 
 ### Related
-* [RangeSlider](www.)
+* [RangeSlider](https://github.com/appitierre/aptr-uikit/wiki/Range-Slider)
