@@ -1,7 +1,7 @@
 # ButtonGroup
 This component is useful for grouping a series of buttons together on a single line. 
 
-![](https://github.com/appitierre/aptr-uikit/blob/master/src/images/ButtonGroup.png)
+![](https://github.com/appitierre/aptr-uikit/blob/master/src/images/ButtonGroupExampleScreenshot.png)
 
 ### Props
 The props needed for this component are listed and explained below:
@@ -9,7 +9,7 @@ The props needed for this component are listed and explained below:
 * ``buttonType`` - This prop must be a ``string``.
 * ``value`` - This prop must be a ``string``.
 * ``buttons`` - This prop must be a ``object``. In the object you must have two keys that come with a value. These are a _icon and _value. 
-* ``onChange`` - This prop must be a ``function``.
+* ``onChange`` - This prop must be a ``function``. 
 * `isSmall` - This prop must be a ``boolean``. Use this to have a smaller version of the component
 
 
