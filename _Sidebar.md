@@ -2,6 +2,8 @@
 
 [Home](https://github.com/appitierre/aptr-uikit/wiki/Home)
 
+[Accordion](https://github.com/appitierre/aptr-uikit/wiki/Accordion)
+
 [Action Bar](https://github.com/appitierre/aptr-uikit/wiki/Action-Bar)
 
 [Alert Info](https://github.com/appitierre/aptr-uikit/wiki/Alert-Info)
