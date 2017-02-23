@@ -32,6 +32,8 @@
 
 [Folder](https://github.com/appitierre/aptr-uikit/wiki/Folder)
 
+[Forms](https://github.com/appitierre/aptr-uikit/wiki/Forms)
+
 [List](https://github.com/appitierre/aptr-uikit/wiki/List)
 
 [Loading](https://github.com/appitierre/aptr-uikit/wiki/Loading)
