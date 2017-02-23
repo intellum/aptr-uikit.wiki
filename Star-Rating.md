@@ -2,7 +2,7 @@
 
 The Star Rating component consists of flatButtons. It's best use would be if you were creating a voting system.
 
-![](https://github.com/appitierre/aptr-uikit/blob/master/src/images/StarRating.png)
+![](https://github.com/appitierre/aptr-uikit/blob/master/src/images/StarRatingExampleScreenshot.png)
 
 ### Props
 The props needed for this component are listed and explained below:
