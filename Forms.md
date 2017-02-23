@@ -1,6 +1,8 @@
 # Forms
 The forms module gives you various different option types for you to implement your preferred form.
 
+![](https://github.com/appitierre/aptr-uikit/blob/master/src/images/FormsExampleScreenshot.png)
+
 ### Props
 The props needed for this component are listed and explained below:
 
