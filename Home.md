@@ -44,4 +44,4 @@ Take a look at the list of components below and how you can use them yourself.
 * [SelectOption](https://github.com/appitierre/aptr-uikit/wiki/Select-Option)
 * [StarRating](https://github.com/appitierre/aptr-uikit/wiki/Star-Rating)
 * [Tag](https://github.com/appitierre/aptr-uikit/wiki/Tag)
-* [TileItem](https://github.com/appitierre/aptr-uikit/wiki/TileItem)
+* [TileItem](https://github.com/appitierre/aptr-uikit/wiki/Tile-Item)
