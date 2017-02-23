@@ -1,6 +1,8 @@
 # DetailTileItem
 This element is used to present a snippet of text and an image. An action button is also displayed for the user to interact with if they wanted to find out more about that tile.
 
+![](https://github.com/appitierre/aptr-uikit/blob/master/src/images/DetailItemExampleScreenshot.png)
+
 ### Props
 The props needed for this component are listed and explained below:
 
