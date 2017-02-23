@@ -50,6 +50,8 @@
 
 [Search Bar](https://github.com/appitierre/aptr-uikit/wiki/Search-Bar)
 
+[Search Filter](https://github.com/appitierre/aptr-uikit/wiki/Search-Filter)
+
 [Select Option](https://github.com/appitierre/aptr-uikit/wiki/Select-Option)
 
 [StarRating](https://github.com/appitierre/aptr-uikit/wiki/Star-Rating)
