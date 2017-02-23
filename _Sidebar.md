@@ -56,6 +56,6 @@
 
 [Select Option](https://github.com/appitierre/aptr-uikit/wiki/Select-Option)
 
-[StarRating](https://github.com/appitierre/aptr-uikit/wiki/Star-Rating)
+[Star Rating](https://github.com/appitierre/aptr-uikit/wiki/Star-Rating)
 
 [Tag](https://github.com/appitierre/aptr-uikit/wiki/Tag)
