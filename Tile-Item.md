@@ -1,6 +1,8 @@
 # TileItem
 Similar to the DetailTileItem, this element is used to display a title and an image to give the user an idea of what content will be shown if they were to click the action button in the middle.
 
+![](https://github.com/appitierre/aptr-uikit/blob/master/src/images/TileItemExampleScreenshot.png)
+
 ### Props
 The props needed for this component are listed and explained below:
 
