@@ -1,6 +1,8 @@
 # Narrative
 The narrative is a great presentational component for displaying images and short bits of text in a slider like manner.
 
+![](https://github.com/appitierre/aptr-uikit/blob/master/src/images/NarrativeExampleScreenshot.png)
+
 ### Props
 The props needed for this component are listed and explained below:
 
