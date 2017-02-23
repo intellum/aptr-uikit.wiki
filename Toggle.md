@@ -1,6 +1,8 @@
 # Toggle
 This ui element displays to the user an on or off looking choice.
 
+![](https://github.com/appitierre/aptr-uikit/blob/master/src/images/ToggleExampleScreenshot.png)
+
 ### Props
 The props needed for this component are listed and explained below:
 
