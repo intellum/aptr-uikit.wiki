@@ -39,6 +39,7 @@ Take a look at the list of components below and how you can use them yourself.
 * [ProgressBar](https://github.com/appitierre/aptr-uikit/wiki/Progress-bar)
 * [RangeSlider](https://github.com/appitierre/aptr-uikit/wiki/Range-slider)
 * [SearchBar](https://github.com/appitierre/aptr-uikit/wiki/Search-Bar)
+* [SearchFilter](https://github.com/appitierre/aptr-uikit/wiki/Search-Filter)
 * [SelectOption](https://github.com/appitierre/aptr-uikit/wiki/Select-Option)
 * [StarRating](https://github.com/appitierre/aptr-uikit/wiki/Star-Rating)
 * [Tag](https://github.com/appitierre/aptr-uikit/wiki/Tag)
