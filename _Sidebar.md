@@ -59,3 +59,5 @@
 [Star Rating](https://github.com/appitierre/aptr-uikit/wiki/Star-Rating)
 
 [Tag](https://github.com/appitierre/aptr-uikit/wiki/Tag)
+
+[Tile Item](https://github.com/appitierre/aptr-uikit/wiki/Tile-Item)
