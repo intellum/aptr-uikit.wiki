@@ -40,6 +40,8 @@
 
 [Message](https://github.com/appitierre/aptr-uikit/wiki/Message)
 
+[Narrative](https://github.com/appitierre/aptr-uikit/wiki/Narrative)
+
 [Pagination](https://github.com/appitierre/aptr-uikit/wiki/Pagination)
 
 [Progress Bar](https://github.com/appitierre/aptr-uikit/wiki/Progress-Bar)
