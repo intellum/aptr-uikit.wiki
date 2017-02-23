@@ -60,6 +60,8 @@
 
 [Tag](https://github.com/appitierre/aptr-uikit/wiki/Tag)
 
+[Tabs](https://github.com/appitierre/aptr-uikit/wiki/Tabs)
+
 [Tile Item](https://github.com/appitierre/aptr-uikit/wiki/Tile-Item)
 
 [Toggle](https://github.com/appitierre/aptr-uikit/wiki/Toggle)
