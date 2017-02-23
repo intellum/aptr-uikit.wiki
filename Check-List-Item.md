@@ -1,6 +1,8 @@
 # CheckListItem
 The check list item component is used when you want your list of items to be checkable and have a check box on the side of it.
 
+![](https://github.com/appitierre/aptr-uikit/blob/master/src/images/CheckListItemExampleScreenshot.png)
+
 ### Props
 The props needed for this component are listed and explained below:
 
