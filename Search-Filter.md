@@ -1,6 +1,8 @@
 # SearchFilter
 The searchFilter can be used for searching specific items and then using the button on the left hand side to filter down your results.
 
+![](https://github.com/appitierre/aptr-uikit/blob/master/src/images/SearchFilterExampleScreenshot.png)
+
 ### Props
 The props needed for this component are listed and explained below:
 
