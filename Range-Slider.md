@@ -1,7 +1,7 @@
 # RangeSlider
 The rangeSlider component is used to slide between different sets of values.
 
-![](https://github.com/appitierre/aptr-uikit/blob/master/src/images/RangeSlider.png)
+![](https://github.com/appitierre/aptr-uikit/blob/master/src/images/RangeSliderExampleScreenshot.png)
 
 ### Props
 The props needed for this component are listed and explained below:
