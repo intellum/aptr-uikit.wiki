@@ -45,3 +45,4 @@ Take a look at the list of components below and how you can use them yourself.
 * [StarRating](https://github.com/appitierre/aptr-uikit/wiki/Star-Rating)
 * [Tag](https://github.com/appitierre/aptr-uikit/wiki/Tag)
 * [TileItem](https://github.com/appitierre/aptr-uikit/wiki/Tile-Item)
+* [Toggle](https://github.com/appitierre/aptr-uikit/wiki/Toggle)
