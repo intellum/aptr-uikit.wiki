@@ -1,7 +1,7 @@
 # Card
 The card component displays content and items inside of it, and looks similar to a playing card.
 
-![](https://github.com/appitierre/aptr-uikit/blob/master/src/images/Card.png)
+![](https://github.com/appitierre/aptr-uikit/blob/master/src/images/CardExampleScreenshot.png)
  
 ### Props
 
