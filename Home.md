@@ -27,6 +27,7 @@ Take a look at the list of components below and how you can use them yourself.
 * [CSSBorderRadiusSelector](https://github.com/appitierre/aptr-uikit/wiki/CSS-Border-Radius-Selector)
 * [CssBorderSelector](https://github.com/appitierre/aptr-uikit/wiki/CSS-Border-Selector)
 * [CssValue](https://github.com/appitierre/aptr-uikit/wiki/CSS-Value)
+* [DropDown](https://github.com/appitierre/aptr-uikit/wiki/Drop-Down)
 * [FlatButton](https://github.com/appitierre/aptr-uikit/wiki/Flat-Button)
 * [Folder](https://github.com/appitierre/aptr-uikit/wiki/Folder)
 * [List](https://github.com/appitierre/aptr-uikit/wiki/List)
