@@ -26,6 +26,8 @@
 
 [CSS Value](https://github.com/appitierre/aptr-uikit/wiki/CSS-Value)
 
+[Detail Tile Item](https://github.com/appitierre/aptr-uikit/wiki/Detail-Tile-Item)
+
 [Drop Down](https://github.com/appitierre/aptr-uikit/wiki/Drop-Down)
 
 [Flat Button](https://github.com/appitierre/aptr-uikit/wiki/Flat-Button)
