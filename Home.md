@@ -34,6 +34,7 @@ Take a look at the list of components below and how you can use them yourself.
 * [List](https://github.com/appitierre/aptr-uikit/wiki/List)
 * [Loading](https://github.com/appitierre/aptr-uikit/wiki/Loading)
 * [Message](https://github.com/appitierre/aptr-uikit/wiki/Message)
+* [Narrative](https://github.com/appitierre/aptr-uikit/wiki/Narrative)
 * [Pagination](https://github.com/appitierre/aptr-uikit/wiki/Pagination)
 * [ProgressBar](https://github.com/appitierre/aptr-uikit/wiki/Progress-bar)
 * [RangeSlider](https://github.com/appitierre/aptr-uikit/wiki/Range-slider)
