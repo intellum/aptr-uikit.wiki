@@ -43,6 +43,7 @@ Take a look at the list of components below and how you can use them yourself.
 * [SearchFilter](https://github.com/appitierre/aptr-uikit/wiki/Search-Filter)
 * [SelectOption](https://github.com/appitierre/aptr-uikit/wiki/Select-Option)
 * [StarRating](https://github.com/appitierre/aptr-uikit/wiki/Star-Rating)
+* [Tabs](https://github.com/appitierre/aptr-uikit/wiki/Tabs)
 * [Tag](https://github.com/appitierre/aptr-uikit/wiki/Tag)
 * [TileItem](https://github.com/appitierre/aptr-uikit/wiki/Tile-Item)
 * [Toggle](https://github.com/appitierre/aptr-uikit/wiki/Toggle)
