@@ -1,6 +1,8 @@
 # DropDown
 A dropDown component is used to select between different choices in a form styled way.
 
+![](https://github.com/appitierre/aptr-uikit/blob/master/src/images/DropDownExampleScreenshot.png)
+
 ### Props
 The props needed for this component are listed and explained below:
 
