@@ -34,6 +34,8 @@
 
 [List](https://github.com/appitierre/aptr-uikit/wiki/List)
 
+[Loading](https://github.com/appitierre/aptr-uikit/wiki/Loading)
+
 [Message](https://github.com/appitierre/aptr-uikit/wiki/Message)
 
 [Pagination](https://github.com/appitierre/aptr-uikit/wiki/Pagination)
